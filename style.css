@@ -1,0 +1,256 @@
+@font-face {
+    font-family: "Spotify Mix";
+    src: url("https://db.onlinewebfonts.com/t/424dca828dee407629efe273d0a28630.eot");
+    src: url("https://db.onlinewebfonts.com/t/424dca828dee407629efe273d0a28630.eot?#iefix")format("embedded-opentype"),
+        url("https://db.onlinewebfonts.com/t/424dca828dee407629efe273d0a28630.woff2")format("woff2"),
+        url("https://db.onlinewebfonts.com/t/424dca828dee407629efe273d0a28630.woff")format("woff"),
+        url("https://db.onlinewebfonts.com/t/424dca828dee407629efe273d0a28630.ttf")format("truetype"),
+        url("https://db.onlinewebfonts.com/t/424dca828dee407629efe273d0a28630.svg#Spotify Mix")format("svg");
+}
+
+@font-face {
+    font-family: "Musicalism";
+    src: url("https://db.onlinewebfonts.com/t/39dcd4e6be19f476de0bc060d8d8a988.eot");
+    src: url("https://db.onlinewebfonts.com/t/39dcd4e6be19f476de0bc060d8d8a988.eot?#iefix")format("embedded-opentype"),
+        url("https://db.onlinewebfonts.com/t/39dcd4e6be19f476de0bc060d8d8a988.woff2")format("woff2"),
+        url("https://db.onlinewebfonts.com/t/39dcd4e6be19f476de0bc060d8d8a988.woff")format("woff"),
+        url("https://db.onlinewebfonts.com/t/39dcd4e6be19f476de0bc060d8d8a988.ttf")format("truetype"),
+        url("https://db.onlinewebfonts.com/t/39dcd4e6be19f476de0bc060d8d8a988.svg#D3 Musicalism")format("svg");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Spotify Mix";
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    color: white;
+}
+
+h1 {
+    color: #CD5427;
+    z-index: 1;
+    font-family: "Musicalism";
+}
+
+h2 {
+    font-size: 80px;
+    font-family: "Musicalism";
+    font-weight: 100;
+}
+
+h4 {
+    font-size: 16px;
+}
+
+h5 {
+    font-size: 12px;
+
+}
+
+main {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: url(./assets/video/musicwave.mp4);
+    background-position: center;
+    background-size: cover;
+
+}
+
+.bgVideo {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.container {
+    height: 40vw;
+    width: 30vw;
+    background-color: rgba(60, 60, 60, 0.263);
+    backdrop-filter: blur(20px);
+    padding: 10px;
+    border-radius: 10px;
+    z-index: 1;
+}
+
+.card {
+    height: 50%;
+    width: 100%;
+    background: url(./assets/img/mutt.jpeg);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    border-radius: 10px;
+}
+
+.songDetails {
+    padding: 5px 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    background: rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2px);
+}
+
+
+.bar {
+    height: 6px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.2);
+    margin-top: 30px;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+}
+
+.progress {
+    height: 100%;
+    background: white;
+    position: absolute;
+    left: 0;
+    top: 0;
+    border-radius: 10px;
+}
+
+.time {
+    margin-top: 1%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.control {
+    margin-top: 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.control img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+#play img {
+    transform: translateX(3px);
+    width: 30px;
+    height: 30px;
+}
+
+#left,
+#right {
+    height: 35px;
+    width: 35px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+#play {
+    height: 55px;
+    width: 55px;
+    background: white;
+    border-radius: 50%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+
+.loopname {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-top: 10%;
+}
+
+.scroll {
+    animation: fadeLoop 4s ease-in-out infinite;
+}
+
+@keyframes fadeLoop {
+    0% {
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    80% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}
+
+
+/*  Responsive Design  */
+
+@media (max-width:1180px) {
+    h2 {
+        font-size: 50px;
+    }
+
+    .container {
+        height: 45vw;
+        width: 30vw;
+    }
+}
+
+@media (max-width:850px) {
+    h2 {
+        font-size: 50px;
+    }
+
+    .container {
+        height: 60vw;
+        width: 40vw;
+    }
+}
+
+@media (max-width:640px) {
+    h2 {
+        font-size: 30px;
+    }
+
+    h4 {
+        font-size: 14px;
+    }
+
+    h5 {
+        font-size: 10px;
+
+    }
+
+    .container {
+        height: 100vw;
+        width: 70vw;
+    }
+}
