@@ -36,7 +36,6 @@ let song = [
 // Setup
 let audio = new Audio();
 let index = 0;
-let isPlaying = false;
 
 // Select Elements
 let coverImg = document.querySelector('.card');
@@ -68,14 +67,12 @@ loadSong(index);
 // Play/Pause
 playPause.addEventListener('click', function () {
 
-    if (isPlaying === false) {
+    if (audio.paused) {
         audio.play();
-        isPlaying = true;
         playImg.src = "./assets/svg/pause.svg";
         playImg.style.transform = 'translateX(0px)';
     } else {
         audio.pause();
-        isPlaying = false;
         playImg.src = "./assets/svg/play.svg";
         playImg.style.transform = 'translateX(3px)';
     }
